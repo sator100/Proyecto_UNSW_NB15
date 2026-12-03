@@ -1,5 +1,3 @@
 {
-  "omitted_optional_models": {
-    "XGBoost": "Not installed: No module named 'xgboost'"
-  }
+  "omitted_optional_models": {}
 }
